@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.finish-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.finish-card {
+  width: 1100px;
+  height: 650px;
+  background: #ffffff;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.finish-left {
+  width: 50%;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.finish-left h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.finish-left h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.finish-subtitle {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.field-label {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #dcdcdc;
+  padding: 12px 35px 12px 0;
+  font-size: 14px;
+  background: transparent;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-bottom: 2px solid #5b6ef5;
+}
+
+.input-icon {
+  position: absolute;
+  right: 0;
+  top: 14px;
+  color: #888;
+  font-size: 14px;
+}
+
+.finish-btn {
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 8px;
+  background: #5b6ef5;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.finish-btn:hover {
+  background: #4d5ee9;
+}
+
+.finish-right {
+  width: 50%;
+  background: linear-gradient(135deg, #4f6df5, #3557e0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.finish-right img {
+  width: 78%;
+  max-width: 430px;
+  object-fit: contain;
+}
+
+@media (max-width: 992px) {
+  .finish-card {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .finish-left,
+  .finish-right {
+    width: 100%;
+  }
+
+  .finish-left {
+    padding: 40px;
+  }
+
+  .finish-right {
+    padding: 40px;
+  }
+
+  .finish-btn {
+    width: 100%;
+  }
+}
