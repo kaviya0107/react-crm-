@@ -1,6 +1,7 @@
 import "./../styles/Finish.css";
 import { useState } from "react";
-import { FaEnvelope } from "react-icons/fa";
+
+import emailIcon from "../assets/icons/email.svg";
 import finishImage from "../assets/finish-image.png";
 
 function Finish() {
@@ -17,25 +18,35 @@ function Finish() {
         <div className="finish-left">
 
           <h1>Registration complete.</h1>
+
           <h2>Subscribe to our newsletters.</h2>
 
           <p className="finish-subtitle">
             Now you can setup your projects and teams
           </p>
 
-          <label className="field-label">
-            Email
-          </label>
+          <div className="form-group">
 
-          <div className="input-group">
-            <input
-              type="email"
-              placeholder="Start typing..."
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
+            <label className="field-label">
+              Email
+            </label>
 
-            <FaEnvelope className="input-icon" />
+            <div className="input-group">
+              <input
+                type="email"
+                placeholder="Start typing..."
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+
+              <img
+                src={emailIcon}
+                alt="Email"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
 
           <button

@@ -2,7 +2,10 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Segoe UI", sans-serif;
+  
+}
+body {
+    font-family: "Lato", sans-serif;
 }
 
 .signup-container {
@@ -24,6 +27,8 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
+/* LEFT */
+
 .signup-left {
   width: 50%;
   padding: 45px 70px;
@@ -35,44 +40,57 @@
 }
 
 .signup-left h1 {
-  width: 100%;
-  font-size: 18px;
+  width: 373px;
+  font-family: "Lato",sans-serif;
+  font-size: 32px;
   font-weight: 700;
-  color: #222;
-  margin-bottom: 4px;
+  line-height: 42px;
+  letter-spacing: 0;
+  color: #1C1D21;
+  margin:0;
   text-align: left;
+  margin-bottom: 0;
 }
 
 .signup-left h2 {
-  width: 100%;
-  font-size: 18px;
+  width: 373px;
+  font-family: "Lato",sans-serif;
+  font-size: 32px;
   font-weight: 700;
-  color: #222;
-  margin-bottom: 10px;
+  line-height: 42px;
+  letter-spacing: 0;
+  color:#1C1D21;
+  margin:0;
   text-align: left;
+  margin-top: 0;
+  margin-bottom: 14px;
 }
 
 .signup-subtitle {
-  width: 100%;
-  font-size: 12px;
-  color: #9ca3af;
-  margin-bottom: 22px;
+  font-family: "Lato",sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #8085a5;
+  margin-bottom: 40px;
   text-align: left;
 }
 
 .form-group {
   width: 100%;
-  margin-bottom: 12px;
+  margin-bottom: px;
 }
 
 .form-group label {
+  font-family: "Lato",sans-serif;
   display: block;
   width: 100%;
   text-align: left;
-  font-size: 13px;
-  font-weight: 500;
-  color: #4b5563;
+  font-size: 14px;
+  font-weight: 400;
+  color: #8181A5;
   margin-bottom: 6px;
+  line-height: 21px;
 }
 
 .input-group {
@@ -81,48 +99,86 @@
 }
 
 .input-group input {
+  font-family: "Lato",sans-serif;
   width: 100%;
-  height: 44px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  padding: 0 45px 0 15px;
-  font-size: 14px;
+  line-height: 24px;
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 0;
+  padding: 0 40px 8px 0;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 700;
   outline: none;
+  color:#1C1D21;
+
 }
 
 .input-group input:focus {
-  border-color: #5b6ef5;
+  border-color:2px solid #5b6ef5;
 }
+
+/* SVG ICON */
 
 .input-icon {
   position: absolute;
-  right: 15px;
-  top: 14px;
-  color: #8b8b8b;
-  font-size: 14px;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  filter: brightness(0);
+}
+.checkbox-row{
+    width:100%;
+    margin:18px 0 28px;
 }
 
-.checkbox-row {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 10px;
-  margin-top: 10px;
-  margin-bottom: 18px;
+.checkbox-container{
+    display:flex;
+    align-items:center;
+    cursor:pointer;
+    user-select:none;
 }
 
-.checkbox-row input[type="checkbox"] {
-  width: 18px;
-  height: 18px;
-  accent-color: #5b6ef5;
-  cursor: pointer;
+.checkbox-container input{
+    display:none;
 }
 
-.checkbox-row span {
-  font-size: 14px;
-  color: #4b5563;
-  font-weight: 600;
+.checkmark{
+    width:26px;
+    height:26px;
+    border:3px solid #5B6EF5;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-right:14px;
+    transition:.2s;
+}
+
+.checkmark::after{
+    content:"";
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#5B6EF5;
+    transform:scale(0);
+    transition:.2s;
+}
+
+.checkbox-container input:checked + .checkmark::after{
+    transform:scale(1);
+}
+
+.checkbox-text{
+    font-family:"Lato",sans-serif;
+    font-size:14px;
+    font-weight:700;
+    line-height:21px;
+    color:#1C1D21;
 }
 
 .btn-row {
@@ -141,6 +197,11 @@
   color: #fff;
   font-weight: 600;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #4a5be3;
 }
 
 .signin-btn {
@@ -152,6 +213,11 @@
   color: #5b6ef5;
   font-weight: 600;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.signin-btn:hover {
+  background: #dde4ff;
 }
 
 .social-text {
@@ -178,10 +244,19 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  color: #6b7280;
+  color: #dd8811;
   cursor: pointer;
   font-size: 14px;
+  transition: 0.3s;
 }
+
+.social-icons div:hover {
+  background: #5b6ef5;
+  color: #fff;
+  border-color: #5b6ef5;
+}
+
+/* RIGHT */
 
 .signup-right {
   width: 50%;

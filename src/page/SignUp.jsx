@@ -1,14 +1,17 @@
 import "./../styles/SignUp.css";
 import { Link, useNavigate } from "react-router-dom";
 import { useState } from "react";
+
 import {
-  FaUser,
-  FaEnvelope,
-  FaLock,
   FaGoogle,
   FaFacebookF,
-  FaTwitter
+  FaTwitter,
 } from "react-icons/fa";
+
+import userIcon from "../assets/icons/user.svg";
+import emailIcon from "../assets/icons/email.svg";
+import lockIcon from "../assets/icons/lock.svg";
+
 import signupImage from "../assets/signin-image.png";
 
 function SignUp() {
@@ -34,6 +37,8 @@ function SignUp() {
   return (
     <div className="signup-container">
       <div className="signup-card">
+
+        {/* LEFT SIDE */}
         <div className="signup-left">
 
           <h1>Welcome to our CRM.</h1>
@@ -43,6 +48,7 @@ function SignUp() {
             Enter your details to proceed further
           </p>
 
+          {/* Full Name */}
           <div className="form-group">
             <label>Full name</label>
 
@@ -53,9 +59,16 @@ function SignUp() {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
               />
-              <FaUser className="input-icon" />
+
+              <img
+                src={userIcon}
+                alt="User"
+                className="input-icon"
+              />
             </div>
           </div>
+
+          {/* Email */}
           <div className="form-group">
             <label>Email</label>
 
@@ -66,9 +79,16 @@ function SignUp() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
               />
-              <FaEnvelope className="input-icon" />
+
+              <img
+                src={emailIcon}
+                alt="Email"
+                className="input-icon"
+              />
             </div>
           </div>
+
+          {/* Password */}
           <div className="form-group">
             <label>Password</label>
 
@@ -79,14 +99,24 @@ function SignUp() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
               />
-              <FaLock className="input-icon" />
+
+              <img
+                src={lockIcon}
+                alt="Lock"
+                className="input-icon"
+              />
             </div>
           </div>
-          <div className="checkbox-row">
-            <input type="checkbox" />
-            <span><strong>I agree with terms & conditions</strong></span>
-          </div>
 
+          <label className="checkbox-container">
+  <input type="checkbox" />
+  <span className="checkmark"></span>
+  <span className="checkbox-text">
+    I agree with terms & conditions
+  </span>
+</label>
+
+          {/* Buttons */}
           <div className="btn-row">
             <button
               className="signup-btn"
@@ -102,25 +132,28 @@ function SignUp() {
             </Link>
           </div>
 
+          {/* Social Login */}
           <p className="social-text">
             Or sign in with
           </p>
 
           <div className="social-icons">
-  <div>
-    <FaTwitter />
-  </div>
+            <div>
+              <FaTwitter />
+            </div>
 
-  <div>
-    <FaGoogle />
-  </div>
+            <div>
+              <FaGoogle />
+            </div>
 
-  <div>
-    <FaFacebookF />
-  </div>
-</div>
+            <div>
+              <FaFacebookF />
+            </div>
+          </div>
 
         </div>
+
+        {/* RIGHT SIDE */}
         <div className="signup-right">
           <img
             src={signupImage}

@@ -3,14 +3,15 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 
 import {
-  FaEnvelope,
-  FaLock,
   FaGoogle,
   FaFacebookF,
-  FaTwitter
+  FaTwitter,
 } from "react-icons/fa";
 
 import loginImage from "../assets/login-image.png";
+
+import emailIcon from "../assets/icons/email.svg";
+import lockIcon from "../assets/icons/lock.svg";
 
 function SignIn() {
   const [email, setEmail] = useState("");
@@ -24,6 +25,8 @@ function SignIn() {
     <div className="signin-container">
       <div className="signin-card">
 
+        {/* LEFT SECTION */}
+
         <div className="signin-left">
 
           <h1>Welcome to our CRM.</h1>
@@ -34,38 +37,70 @@ function SignIn() {
             Enter your details to proceed further
           </p>
 
-          <label className="field-label">
-            Email
-          </label>
+          {/* Email */}
 
-          <div className="input-group">
-            <input
-              type="email"
-              placeholder=""
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
-            <FaEnvelope className="input-icon" />
+          <div className="form-group">
+
+            <label>Email</label>
+
+            <div className="input-group">
+
+              <input
+                type="email"
+                placeholder=""
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+
+              <img
+                src={emailIcon}
+                alt="Email"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
 
-          <label className="field-label">
-            Password
-          </label>
+          {/* Password */}
 
-          <div className="input-group">
-            <input
-              type="password"
-              placeholder="Start typing..."
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-            />
-            <FaLock className="input-icon" />
+          <div className="form-group">
+
+            <label>Password</label>
+
+            <div className="input-group">
+
+              <input
+                type="password"
+                placeholder="Start typing..."
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+              />
+
+              <img
+                src={lockIcon}
+                alt="Password"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
+
+          {/* Remember */}
 
           <div className="remember-row">
-            <label className="remember-label">
-              <input type="radio" />
-              Remember me
+
+            <label className="checkbox-container">
+
+              <input type="checkbox" />
+
+              <span className="checkmark"></span>
+
+              <span className="checkbox-text">
+                Remember me
+              </span>
+
             </label>
 
             <Link
@@ -74,7 +109,10 @@ function SignIn() {
             >
               Recover password
             </Link>
+
           </div>
+
+          {/* Buttons */}
 
           <div className="btn-row">
 
@@ -86,38 +124,48 @@ function SignIn() {
             </button>
 
             <Link to="/signup">
+
               <button className="signup-btn-secondary">
                 Sign Up
               </button>
+
             </Link>
 
           </div>
+
+          {/* Social */}
 
           <p className="social-text">
             Or sign in with
           </p>
 
           <div className="social-icons">
+
             <div>
-    <FaTwitter />
-  </div>
+              <FaTwitter />
+            </div>
 
-  <div>
-    <FaGoogle />
-  </div>
+            <div>
+              <FaGoogle />
+            </div>
 
-  <div>
-    <FaFacebookF />
-  </div>
-</div>
+            <div>
+              <FaFacebookF />
+            </div>
+
+          </div>
 
         </div>
 
+        {/* RIGHT SECTION */}
+
         <div className="signin-right">
+
           <img
             src={loginImage}
-            alt="Login"
+            alt="Login Illustration"
           />
+
         </div>
 
       </div>

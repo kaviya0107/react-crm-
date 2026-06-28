@@ -1,7 +1,12 @@
 import "./../styles/RegisterCompany.css";
 import { useNavigate } from "react-router-dom";
-import { FaBuilding, FaUsers, FaPhone } from "react-icons/fa";
+
+import companyIcon from "../assets/icons/company.svg";
+import peopleIcon from "../assets/icons/people.svg";
+import phoneIcon from "../assets/icons/phone.svg";
+
 import { IoChevronDown } from "react-icons/io5";
+
 import companyImage from "../assets/company-image.png";
 
 function RegisterCompany() {
@@ -18,6 +23,7 @@ function RegisterCompany() {
   return (
     <div className="company-container">
       <div className="company-card">
+
         <div className="company-left">
 
           <h1>Welcome to our CRM.</h1>
@@ -26,53 +32,93 @@ function RegisterCompany() {
           <p className="company-subtitle">
             Enter your details to proceed further
           </p>
-          <label className="field-label">
-            Company name
-          </label>
 
-          <div className="input-group">
-            <input
-              type="text"
-              placeholder=""
-            />
-            <FaBuilding className="input-icon" />
+          <div className="form-group">
+
+            <label className="field-label">
+              Company name
+            </label>
+
+            <div className="input-group">
+              <input
+                type="text"
+                placeholder=""
+              />
+
+              <img
+                src={companyIcon}
+                alt="Company"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
-          <label className="field-label">
-            Employees
-          </label>
 
-          <div className="input-group">
-            <input
-              type="text"
-              placeholder=""
-            />
-            <FaUsers className="input-icon" />
+          <div className="form-group">
+
+            <label className="field-label">
+              Employees
+            </label>
+
+            <div className="input-group">
+              <input
+                type="text"
+                placeholder=""
+              />
+
+              <img
+                src={peopleIcon}
+                alt="Employees"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
 
-          <label className="field-label">
-            Business
-          </label>
+          <div className="form-group">
 
-          <div className="input-group">
-            <input
-              type="text"
-              placeholder="Select business type"
-            />
-            <IoChevronDown className="input-icon" />
+            <label className="field-label">
+              Business
+            </label>
+
+            <div className="input-group">
+              <input
+                type="text"
+                placeholder="Select business type"
+              />
+
+              <IoChevronDown className="input-icon dropdown-icon" />
+
+            </div>
+
           </div>
-          <label className="field-label">
-            Phone
-          </label>
 
-          <div className="input-group">
-            <input
-              type="text"
-              placeholder="Start typing..."
-            />
-            <FaPhone className="input-icon" />
+          <div className="form-group">
+
+            <label className="field-label">
+              Phone
+            </label>
+
+            <div className="input-group">
+              <input
+                type="text"
+                placeholder="Start typing..."
+              />
+
+              <img
+                src={phoneIcon}
+                alt="Phone"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
 
           <div className="btn-row">
+
             <button
               className="cancel-btn"
               onClick={handleCancel}
@@ -86,14 +132,18 @@ function RegisterCompany() {
             >
               Next
             </button>
+
           </div>
 
         </div>
+
         <div className="company-right">
+
           <img
             src={companyImage}
             alt="Company Registration"
           />
+
         </div>
 
       </div>

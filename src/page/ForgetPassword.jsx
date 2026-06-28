@@ -2,13 +2,14 @@ import "./../styles/ForgetPassword.css";
 import { useState } from "react";
 
 import {
-  FaEnvelope,
   FaGoogle,
   FaFacebookF,
-  FaTwitter
+  FaTwitter,
 } from "react-icons/fa";
 
 import recoverImage from "../assets/recover-image.png";
+
+import emailIcon from "../assets/icons/email.svg";
 
 function ForgetPassword() {
   const [email, setEmail] = useState("");
@@ -21,6 +22,8 @@ function ForgetPassword() {
     <div className="recover-container">
       <div className="recover-card">
 
+        {/* LEFT SECTION */}
+
         <div className="recover-left">
 
           <h1>Lost your password?</h1>
@@ -31,19 +34,32 @@ function ForgetPassword() {
             Enter your details to proceed further
           </p>
 
-          <label className="field-label">
-            Email
-          </label>
+          {/* Email */}
 
-          <div className="input-group">
-            <input
-              type="email"
-              placeholder=""
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
-            <FaEnvelope className="input-icon" />
+          <div className="form-group">
+
+            <label>Email</label>
+
+            <div className="input-group">
+
+              <input
+                type="email"
+                placeholder=""
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+
+              <img
+                src={emailIcon}
+                alt="Email"
+                className="input-icon"
+              />
+
+            </div>
+
           </div>
+
+          {/* Recover Button */}
 
           <button
             className="recover-btn"
@@ -51,6 +67,8 @@ function ForgetPassword() {
           >
             Recover
           </button>
+
+          {/* Social Login */}
 
           <p className="social-text">
             Or sign in with
@@ -74,11 +92,15 @@ function ForgetPassword() {
 
         </div>
 
+        {/* RIGHT SECTION */}
+
         <div className="recover-right">
+
           <img
             src={recoverImage}
             alt="Recover Password"
           />
+
         </div>
 
       </div>
